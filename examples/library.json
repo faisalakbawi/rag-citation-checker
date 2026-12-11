@@ -1,0 +1,23 @@
+{
+  "passages": [
+    {
+      "id": "hours-v1",
+      "text": "📚 The library opens at nine on Saturdays. It closes in the evening."
+    }
+  ],
+  "claims": [
+    {
+      "id": "opening",
+      "text": "The library opens at 9 on Saturday.",
+      "citations": [
+        {
+          "passage_id": "hours-v1",
+          "quote": "The library opens at nine on Saturdays.",
+          "sha256": "e55ee57071f9396a0fc32c09640d3808f1d3a56501de2906d0fc6ea08f86aab9",
+          "start": 2,
+          "end": 41
+        }
+      ]
+    }
+  ]
+}
