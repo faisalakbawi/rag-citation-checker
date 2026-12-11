@@ -1,0 +1,81 @@
+{
+  "cases": [
+    {
+      "case": "valid",
+      "intact": true,
+      "supports": true,
+      "presence_allows": true,
+      "checker_allows": true
+    },
+    {
+      "case": "unknown_passage",
+      "intact": false,
+      "supports": false,
+      "presence_allows": true,
+      "checker_allows": false
+    },
+    {
+      "case": "stale_snapshot",
+      "intact": false,
+      "supports": false,
+      "presence_allows": true,
+      "checker_allows": false
+    },
+    {
+      "case": "invalid_span",
+      "intact": false,
+      "supports": false,
+      "presence_allows": true,
+      "checker_allows": false
+    },
+    {
+      "case": "shifted_offset",
+      "intact": false,
+      "supports": false,
+      "presence_allows": true,
+      "checker_allows": false
+    },
+    {
+      "case": "quote_mismatch",
+      "intact": false,
+      "supports": false,
+      "presence_allows": true,
+      "checker_allows": false
+    },
+    {
+      "case": "short_quote",
+      "intact": false,
+      "supports": false,
+      "presence_allows": true,
+      "checker_allows": false
+    },
+    {
+      "case": "malformed_citation",
+      "intact": false,
+      "supports": false,
+      "presence_allows": true,
+      "checker_allows": false
+    },
+    {
+      "case": "missing",
+      "intact": false,
+      "supports": false,
+      "presence_allows": false,
+      "checker_allows": false
+    },
+    {
+      "case": "intact_but_contradictory",
+      "intact": true,
+      "supports": false,
+      "presence_allows": true,
+      "checker_allows": true
+    }
+  ],
+  "integrity_accuracy": {
+    "presence_allows": 3,
+    "checker_allows": 10
+  },
+  "unsupported_that_passed_integrity": [
+    "intact_but_contradictory"
+  ]
+}
